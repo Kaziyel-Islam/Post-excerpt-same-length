@@ -1,0 +1,14 @@
+selector.pst-exprt{
+  display: -webkit-box;
+  -webkit-line-clamp: 5; 
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 136px; 
+}
+
+@media (max-width: 767px) {
+  selector.pst-exprt{
+    -webkit-line-clamp: 6; 
+  }
+}
